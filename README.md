@@ -96,11 +96,6 @@ The project generates:
 	•	Drainage_Network_Optimization_Report_清华校园雨水管网定线优化.docx
 	•	Node_Layout_Map_节点编号图.pdf
 
----
-
-## 👤 Author | 作者
-
-Althea He
 
 ---
 
